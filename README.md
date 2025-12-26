@@ -14,11 +14,8 @@ This project focuses on detecting stress levels in humans using Machine Learning
 
 - Python
 - OpenCV
-- scikit-learn
-- TensorFlow / Keras
 - Streamlit
-- Pandas / NumPy
-- Matplotlib / Seaborn
+
 
 ## 📦 Installation
 
